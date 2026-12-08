@@ -1,0 +1,109 @@
+
+/* ===== Contact Section ===== */
+
+.contact-section {
+    max-width: 800px;
+
+    padding-block: clamp(45px, 8vw, 80px) 65px;
+
+    text-align: center;
+}
+
+/* ===== Description ===== */
+.contact-description {
+    max-width: 620px;
+
+    margin: -12px auto 28px;
+
+    color: var(--grey);
+}
+
+/* ===== Contact Form ===== */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+
+    gap: 17px;
+
+    padding: clamp(18px, 4vw, 32px);
+
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 14px;
+
+    background: var(--navbar);
+
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.22);
+
+    text-align: left;
+}
+
+/* ===== Input Fields ===== */
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    min-width: 0;
+
+    padding: 14px 15px;
+
+    border: 1px solid #454575;
+    border-radius: 8px;
+
+    outline: none;
+
+    background: var(--background);
+    color: white;
+
+    font-family: inherit;
+    font-size: 1rem;
+
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* ===== Placeholder ===== */
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: #aaa;
+}
+
+/* ===== Focus ===== */
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: var(--purple);
+
+    box-shadow: 0 0 0 3px rgba(181, 138, 255, 0.13);
+}
+
+/* ===== Textarea ===== */
+.contact-form textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+/* ===== Submit Button ===== */
+.contact-form .primary-button {
+    width: 100%;
+}
+
+/* =================================
+   MOBILE RESPONSIVE
+================================= */
+@media screen and (max-width: 480px) {
+
+    .contact-section {
+        padding-block: 40px 50px;
+    }
+
+    .contact-description {
+        font-size: 0.92rem;
+    }
+
+    .contact-form {
+        gap: 14px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        padding: 12px;
+        font-size: 0.94rem;
+    }
+}

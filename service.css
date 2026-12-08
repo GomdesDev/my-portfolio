@@ -1,0 +1,84 @@
+
+/* ===== Services Section ===== */
+
+.services-section {
+    padding-block: clamp(50px, 8vw, 85px);
+}
+
+/* ===== Services Grid ===== */
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 24px;
+}
+
+/* ===== Service Card ===== */
+.service-card {
+    min-width: 0;
+
+    padding: 28px 23px;
+
+    border: 1px solid var(--border);
+    border-bottom: 4px solid var(--purple);
+    border-radius: 13px;
+
+    background: var(--navbar);
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-6px);
+
+    box-shadow: 0 12px 28px rgba(181, 138, 255, 0.13);
+}
+
+.service-card h2 {
+    margin-bottom: 12px;
+
+    color: var(--purple);
+    font-size: 1.2rem;
+    line-height: 1.4;
+
+    overflow-wrap: anywhere;
+}
+
+.service-card p {
+    color: var(--grey);
+    font-size: 0.96rem;
+    line-height: 1.85;
+}
+
+/* =================================
+   TABLET RESPONSIVE
+================================= */
+@media screen and (max-width: 950px) {
+
+    .service-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* =================================
+   MOBILE RESPONSIVE
+================================= */
+@media screen and (max-width: 600px) {
+
+    .services-section {
+        padding-block: 42px 55px;
+    }
+
+    .service-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .service-card {
+        padding: 23px 19px;
+    }
+
+    .service-card:hover {
+        transform: translateY(-3px);
+    }
+}
